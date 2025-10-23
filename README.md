@@ -1,0 +1,2 @@
+# Usynch
+Usynch is a collection of shell scripts that allows user accounts to be synchronized or shared from a central server to other servers.
